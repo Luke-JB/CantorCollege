@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap');
+*{
+    box-sizing:border-box;
+}
+body{
+    font-family: Poppins, Helvetica, sans-serif;
+    background-color: #a79685;
+    margin: auto;
+}
+main{
+    width: auto;
+}
+header{
+    color: #ffff;
+    background-color: #885109;
+    display: flex;
+    justify-content: space-between;
+}
+#logo{
+    width: auto;
+    height: 50px;
+}
+.logo{
+    width: auto;
+    height: auto;
+}
+.burgerClose{
+    text-align: right;
+}
+.img-re{
+    width: 100%;
+    Height: auto;
+}
+.img-map{
+    width: 100%;
+    Height: auto;
+}
+.menu{
+    background-color: #885109;
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    display:none;
+}
+.menu nav ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding-left: 0;
+}
+.menu nav ul li{
+    border-bottom: 1px solid #ffff;
+    padding: 10px;
+}
+.menu nav ul li a{
+    color: #ffff;
+    text-decoration: none;
+}
+.info{
+    margin: -4px;
+    padding: 30px;
+    background-color: #51411b;
+    color: #ffffff;
+}
+.detailsTable{
+    display: inline-block;
+    word-wrap: break-word;
+    margin: 10px;
+    font-size: 12px;
+}
+h3{
+    font-size: medium;
+}
+.sliderContainer{
+    width: auto;
+    margin: auto;
+}
+section img{
+    width: 100%;
+    height: auto;
+}
+.info p a:link{
+    text-decoration:underline;
+    color:#CCCCCC;
+}
+.info p a:visited{
+    text-decoration:none;
+    color:#CCCCCC;
+}
+.info p a:hover{
+    text-decoration:underline;
+    color:#46aaad;
+}
+.info p a:active{
+    text-decoration:underline;
+    color:#CCCCCC;
+}
+.listing{
+    display: flex;
+}
+table{
+    width: 100%;
+    margin:auto;
+    max-width: 600px;
+    min-width: 100px;
+  }
+td{
+    padding: 50px 4px;
+    text-align: left;
+}
+td a:link{
+    text-decoration:underline;
+    color:#f3f3f3;
+} 
+td a:visited{
+    color:#f3f3f3;
+}
+td a:hover{
+    text-decoration:underline;
+    color:#46aaad;
+}
+th{
+    text-transform: none;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    background-color: #885109;
+}
+tr:nth-child(odd){
+    background-color: #885109;
+}
+form>div{
+    margin: 15px 0;
+}
+label{
+    display: block;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+textarea{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 15px;
+}
+input[type="submit"]{
+    margin: 10px auto;
+    text-align: center;
+    width: 100%;
+    padding: 15px;
+}
+.moreContent{
+    display: none;
+}
+.moreContent2{
+    display: none;
+}
+.moreContent3{
+    display: none;
+}
+footer{
+    margin: auto;
+    background-color: #885109;
+    padding: 20px;
+    display: flex;
+    justify-content:space-around;
+    color: #ffffff
+} 
+.footCopy{
+    padding: none;
+}

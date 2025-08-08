@@ -1,0 +1,11 @@
+$(document).ready(function(){
+    $(".burger").click(function(){
+        $(".menu").slideDown("fast")
+    });
+    $(".burgerClose").click(function(){
+        $(".menu").slideUp("fast")
+    });
+    $(".indexLink").click(function(){
+        $(h1).text("Home")
+    });
+});

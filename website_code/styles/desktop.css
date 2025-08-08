@@ -1,0 +1,98 @@
+.menu{
+    background-color: #885109;
+    position: static;
+    display:block;
+    font-size:large;
+}
+.burger, .burgerClose{
+    display: none;
+}
+.img-map{
+    width: 100%;
+    Height: 100%;
+}
+.address{
+    display: flex;
+    justify-content: space-between;
+}
+.menu nav ul{
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.menu nav ul li{
+    border-bottom: none;
+    padding: 5px;
+    padding-left: 30px;
+}
+.menu nav ul li a{
+    color: #ffff;
+    text-decoration: none;
+}
+.searchButton{
+    display: flex;
+    justify-content: flex-end;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+main{
+    max-width: 1000px ;
+    margin:auto;
+}
+.info{
+    margin:-7px;
+    padding: auto;
+    background-color: #51411b;
+    color: #ffffff;
+    display:flexbox;
+}
+.info-sub{
+    background-color: #51411b;
+    color: #ffffff;
+    font-stretch:extra-expanded;
+    font-size:large;
+}
+.courseTitle{
+    justify-content: center;
+}
+table{
+    max-width: 350px;
+    min-width: 100px;
+}
+td{
+    padding: 10px 80px;
+    text-align: left;
+}
+th{
+    text-transform: none;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    background-color: #885109;
+}
+tr:nth-child(odd) {
+    background-color: #885109;
+}
+.searchForm{
+    display:flex;
+    justify-content: center;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 400px;;
+}
+
+input[type="submit"] {
+    width: 400px;
+}
+.sliderPic{
+    margin: 50px;
+}
+footer{
+    margin: auto;
+    padding: 5px;
+    justify-content:space-around;
+}
+.footCopy{
+    padding: auto;
+}
